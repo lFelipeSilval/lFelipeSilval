@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Hello! My name is Luís Felipe Da Silva, I'm 21 years old, and I'm from São Paulo, Brazil. I'm currently studying Computer Engineering at São Francisco Itatiba University.
+Hello! My name is Luís Felipe Da Silva, I'm 21 years old, and I'm from São Paulo, Brazil. I'm currently studying Software Engineering at São Francisco Itatiba University.
 
 I really enjoy technology and software development and am always looking for opportunities to enhance and acquire knowledge and improve my skills.
 
